@@ -10,12 +10,8 @@ Run the following commands on a Ubuntu Machine:
 `npm install`  
 `npm install ng`  
 `npm install`  
-`npm run dev-app`  
-`npm install`  
 `npm install webpack-dev-server`  
-`npm run dev-app`  
 `npm update`  
-`npm run dev-app`  
 `npm rebuild node-sass`  
 `npm install`  
 `npm run dev-app`  
