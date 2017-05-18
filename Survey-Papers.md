@@ -1,3 +1,6 @@
+Operational Transformation
+1. [Consistency in Real-time Collaborative Editing Systems Based on Partial Persistent Sequences](https://smartech.gatech.edu/handle/1853/31372)
+2. [Differential synchronization](http://dl.acm.org/citation.cfm?id=1600198)
 
 P2P Messaging
 1. [Leveraging WebRTC for P2P content distribution in web browsers](http://ieeexplore.ieee.org/abstract/document/6733637/)
@@ -5,3 +8,4 @@ P2P Messaging
 
 Emscripten
 1. [Emscripten: an LLVM-to-JavaScript compiler](http://dl.acm.org/citation.cfm?id=2048224)
+
