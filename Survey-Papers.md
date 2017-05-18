@@ -1,4 +1,4 @@
-Collaborative Editor
+Collaborative Editor (A few for Intro-Sriram)
 1. [Exploiting single-user web applications for shared editing: a generic transformation approach](http://dl.acm.org/citation.cfm?id=2187978)
 2. [CoRED: browser-based Collaborative Real-time Editor for Java web applications](http://dl.acm.org/citation.cfm?id=2145399)
 3. Collabode - [Software Development with Real-Time Collaborative Editing](http://up.csail.mit.edu/other-pubs/maxg-thesis.pdf), [Real-Time Collaborative Coding in a Web IDE](http://dl.acm.org/citation.cfm?id=2047215)
