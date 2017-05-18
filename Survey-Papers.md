@@ -34,5 +34,9 @@ PubSub
 
 ***
 
+Performance & Scalability
+1. [Performance of real-time collaborative editors at large scale: User perspective] (http://ieeexplore.ieee.org/document/7497258/)
+
+
 Wikipedia
 1. [Collaborative real-time editor](https://en.wikipedia.org/wiki/Collaborative_real-time_editor)
