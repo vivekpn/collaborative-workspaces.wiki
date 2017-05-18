@@ -16,7 +16,6 @@ Operational Transformation
 ***
 
 Video by N. Faser https://www.youtube.com/watch?v=S2Hp_1jqpY8
-More links: http://stackoverflow.com/a/26567834/3844728
 
 ***
 
@@ -54,3 +53,5 @@ Blogs:
 Few more:
 1. [Data consistency for P2P collaborative editing](http://dl.acm.org/citation.cfm?id=1180916)
 2. [Coordination Model for Real-Time Collaborative Editors](http://link.springer.com/chapter/10.1007/978-3-642-02053-7_12)
+3. http://stackoverflow.com/a/26567834/3844728
+
