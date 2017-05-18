@@ -7,7 +7,7 @@ Collaborative Editor
 
 ***
 
-Operational Transformation
+Operational Transformation (Sriram)
 1. [Consistency in Real-time Collaborative Editing Systems Based on Partial Persistent Sequences](https://smartech.gatech.edu/handle/1853/31372)
 2. [Differential synchronization](http://dl.acm.org/citation.cfm?id=1600198) 
 3. [High-latency, low-bandwidth windowing in the Jupiter collaboration system](http://dl.acm.org/citation.cfm?doid=215585.215706)
