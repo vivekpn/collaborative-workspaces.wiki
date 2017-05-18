@@ -39,6 +39,17 @@ PubSub
 Performance & Scalability
 1. [Performance of real-time collaborative editors at large scale: User perspective] (http://ieeexplore.ieee.org/document/7497258/)
 
+***
 
 Wikipedia
 1. [Collaborative real-time editor](https://en.wikipedia.org/wiki/Collaborative_real-time_editor)
+
+***
+
+Reads
+https://davidwalsh.name/collaborative-editing-javascript-intro-operational-transformation
+
+
+Few more:
+[Data consistency for P2P collaborative editing](http://dl.acm.org/citation.cfm?id=1180916)
+[Coordination Model for Real-Time Collaborative Editors](http://link.springer.com/chapter/10.1007/978-3-642-02053-7_12)
