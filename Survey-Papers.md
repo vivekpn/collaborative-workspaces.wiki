@@ -31,3 +31,8 @@ Emscripten
 
 PubSub
 1. [A Comparative Study of Pub/Sub Methods in Structured P2P Networks](http://link.springer.com/chapter/10.1007/978-3-540-71661-7_37)
+
+***
+
+Wikipedia
+1. [Collaborative real-time editor](https://en.wikipedia.org/wiki/Collaborative_real-time_editor)
