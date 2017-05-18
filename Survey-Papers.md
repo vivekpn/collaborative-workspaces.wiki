@@ -3,6 +3,7 @@ Collaborative Editor
 2. [CoRED: browser-based Collaborative Real-time Editor for Java web applications](http://dl.acm.org/citation.cfm?id=2145399)
 3. Collabode - [Software Development with Real-Time Collaborative Editing](http://up.csail.mit.edu/other-pubs/maxg-thesis.pdf), [Real-Time Collaborative Coding in a Web IDE](http://dl.acm.org/citation.cfm?id=2047215)
 4. [Building a Web based IDE from Web 2.0 perspective](http://search.proquest.com/openview/3250765ebf5593c4c84d63504cc4a0ef/1?pq-origsite=gscholar&cbl=136216)
+5. [Collaborative Development Environment in Peer-to-Peer Networks](http://ieeexplore.ieee.org/document/7818676/)
 
 ***
 
@@ -10,6 +11,7 @@ Operational Transformation
 1. [Consistency in Real-time Collaborative Editing Systems Based on Partial Persistent Sequences](https://smartech.gatech.edu/handle/1853/31372)
 2. [Differential synchronization](http://dl.acm.org/citation.cfm?id=1600198) 
 3. [High-latency, low-bandwidth windowing in the Jupiter collaboration system](http://dl.acm.org/citation.cfm?doid=215585.215706)
+4. [ Operational transformation algorithm with conflict detection and awareness methods for real-time collaborative editing in P2P environments](http://ieeexplore.ieee.org/document/5952536/)
 
 ***
 
