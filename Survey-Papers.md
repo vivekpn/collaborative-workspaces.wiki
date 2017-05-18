@@ -46,9 +46,10 @@ Wikipedia
 
 ***
 
-Reads
-https://davidwalsh.name/collaborative-editing-javascript-intro-operational-transformation
+Blogs:
+1. [Collaborative Editing in JavaScript: An Intro to Operational Transformation](https://davidwalsh.name/collaborative-editing-javascript-intro-operational-transformation)
 
+***
 
 Few more:
 1. [Data consistency for P2P collaborative editing](http://dl.acm.org/citation.cfm?id=1180916)
