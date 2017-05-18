@@ -51,5 +51,5 @@ https://davidwalsh.name/collaborative-editing-javascript-intro-operational-trans
 
 
 Few more:
-[Data consistency for P2P collaborative editing](http://dl.acm.org/citation.cfm?id=1180916)
-[Coordination Model for Real-Time Collaborative Editors](http://link.springer.com/chapter/10.1007/978-3-642-02053-7_12)
+1. [Data consistency for P2P collaborative editing](http://dl.acm.org/citation.cfm?id=1180916)
+2. [Coordination Model for Real-Time Collaborative Editors](http://link.springer.com/chapter/10.1007/978-3-642-02053-7_12)
