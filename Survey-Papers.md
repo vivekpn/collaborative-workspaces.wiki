@@ -12,6 +12,8 @@ Operational Transformation (Sriram)
 2. [Differential synchronization](http://dl.acm.org/citation.cfm?id=1600198) 
 3. [High-latency, low-bandwidth windowing in the Jupiter collaboration system](http://dl.acm.org/citation.cfm?doid=215585.215706)
 4. [ Operational transformation algorithm with conflict detection and awareness methods for real-time collaborative editing in P2P environments](http://ieeexplore.ieee.org/document/5952536/)
+5. [Comparison of techniques] (https://is.muni.cz/th/374426/fi_m/thesis.pdf)   
+   [Comparions of techniques2] (https://irisate.com/collaborative-editing-solutions-round-up/)
 
 ***
 
