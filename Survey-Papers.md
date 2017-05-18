@@ -9,3 +9,5 @@ P2P Messaging
 Emscripten
 1. [Emscripten: an LLVM-to-JavaScript compiler](http://dl.acm.org/citation.cfm?id=2048224)
 
+PubSub
+1. [A Comparative Study of Pub/Sub Methods in Structured P2P Networks](http://link.springer.com/chapter/10.1007/978-3-540-71661-7_37)
