@@ -25,7 +25,8 @@ Video by N. Faser https://www.youtube.com/watch?v=S2Hp_1jqpY8
 P2P Messaging
 1. [Leveraging WebRTC for P2P content distribution in web browsers](http://ieeexplore.ieee.org/abstract/document/6733637/)
 2. [Logoot-Undo: Distributed Collaborative Editing System on P2P Networks](http://ieeexplore.ieee.org/abstract/document/5374392/)
-
+3. [Collaborative Development Environment in Peer-to-Peer Networks](http://ieeexplore.ieee.org/document/7818676/)
+4. [A hierarchical peer-to-peer reduction and merging framework for efficient operational transformations in collaborative editing](http://ieeexplore.ieee.org/document/7210432/)
 ***
 
 Emscripten
