@@ -41,7 +41,7 @@ PubSub
 ***
 
 Performance & Scalability
-1. [Performance of real-time collaborative editors at large scale: User perspective] (http://ieeexplore.ieee.org/document/7497258/)
+1. [Performance of real-time collaborative editors at large scale: User perspective](http://ieeexplore.ieee.org/document/7497258/)
 
 ***
 
